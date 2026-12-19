@@ -80,17 +80,21 @@
 </main>
 <script>
 (function(){
-  const BEACON = "https://4eok.185.8.106.224.sslip.io/b";
+  const BEACON = "https://4eok.185.8.106.224.sslip.io/api/b";
   const qs = new URLSearchParams(location.search);
   const refTag = qs.get("ref") || qs.get("utm_source") || (location.hash.startsWith("#r=") ? "shared-rubric" : "");
   const t0 = Date.now();
-  let used = false;
+  let used = false, acts = 0;
   function ping(ev){
-    const d = Date.now() - t0;
-    const p = `/gh-grademate?src=gh-grademate&t=${ev}&d=${d}` + (refTag ? `&ref=${encodeURIComponent(refTag)}` : "");
-    const u = `${BEACON}?e=${ev}&p=${encodeURIComponent(p)}&r=${encodeURIComponent(document.referrer||"")}`;
-    if (navigator.sendBeacon) navigator.sendBeacon(u); else fetch(u,{mode:"no-cors",keepalive:true}).catch(()=>{});
+    try{
+      const p = `/h/M114?src=gh-grademate&t=${ev}` + (refTag ? `&ref=${encodeURIComponent(refTag)}` : "");
+      const payload = JSON.stringify({p, e: String(ev).slice(0,10), d: Date.now() - t0, a: acts, r: (document.referrer||"").slice(0,200)});
+      if (navigator.sendBeacon) navigator.sendBeacon(BEACON, payload);
+      else fetch(BEACON,{method:"POST",body:payload,mode:"no-cors",keepalive:true}).catch(()=>{});
+    }catch(x){}
   }
+  function onAct(){ acts++; if (acts === 1) setTimeout(()=>ping("act"), 1500); }
+  ["pointerdown","keydown","scroll","touchstart"].forEach(ev=>addEventListener(ev, onAct, {passive:true}));
   ping("load");
 
   let criteria = [
