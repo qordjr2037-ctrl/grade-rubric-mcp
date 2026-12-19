@@ -1,3 +1,12 @@
+# Free Teacher Essay Rubric Grader & Canvas SpeedGrader Comment Bank (Web Tool + MCP)
+
+> **[Launch Free 5-Second Browser Rubric Grader (No Login)](https://qordjr2037-ctrl.github.io/grade-rubric-mcp/?src=gh-readme)** — Score student essays against custom rubrics, calibrate grades, and copy reusable SpeedGrader comments offline in your browser (free alternative to Gradescope / CoGrader / Turnitin Draft Coach).
+
+- **Try 1 Free 5-Second Batch Essay Rubric Draft:** [GradeMate Express](https://4eok.185.8.106.224.sslip.io/h/M114?src=gh-readme&utm_source=gh-readme&utm_medium=readme-cta)
+- **Live Free Web Tool:** https://qordjr2037-ctrl.github.io/grade-rubric-mcp/?src=gh-readme
+
+---
+
 # GradeMate Essay Rubric & Comment Bank MCP (`grade-rubric-mcp`)
 
 [![Glama MCP Server](https://glama.ai/mcp/servers/@qordjr2037-ctrl/grade-rubric-mcp/badge.svg)](https://glama.ai/mcp/servers/@qordjr2037-ctrl/grade-rubric-mcp)
