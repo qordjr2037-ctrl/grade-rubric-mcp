@@ -276,5 +276,21 @@ document.querySelectorAll('form[action*="/order"]').forEach(function(f){
 document.addEventListener("input",function(){document.querySelectorAll('form[action*="/order"]').forEach(syncForm);},true);
 document.addEventListener("change",function(){document.querySelectorAll('form[action*="/order"]').forEach(syncForm);},true);
 }catch(e){}})();</script>
+<!-- cs-r43-sticky-1tap -->
+<style>body{padding-bottom:68px!important}#cs-r43-sticky{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:rgba(15,23,42,.96);color:#fff;border-top:2px solid #22c55e;padding:8px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;font-family:system-ui,-apple-system,sans-serif;font-size:13px;box-shadow:0 -4px 16px rgba(0,0,0,.25)}#cs-r43-sticky button{border:none;border-radius:6px;padding:8px 14px;font-weight:800;cursor:pointer;font-size:13px}</style>
+<div id="cs-r43-sticky">
+  <span style="font-weight:700;color:#e2e8f0">⚡ Essay Rubric Feedback Pack (5s · No Email)</span>
+  <button type="button" id="cs-r43-free" style="background:#16a34a;color:#fff">Free 5s Report →</button>
+  <button type="button" id="cs-r43-share" style="background:#1e293b;color:#38bdf8;border:1px solid #38bdf8">🔗 Share #r=</button>
+</div>
+<script>(function(){try{
+var E="https://4eok.185.8.106.224.sslip.io/api/b",t0=Date.now(),uSent=0;
+function ping(ev){try{navigator.sendBeacon(E,new Blob([JSON.stringify({p:"/h/M114?src=gh-grademate&t="+ev,e:ev,d:Date.now()-t0,a:1,r:(location.search||location.hash||document.referrer||"").slice(0,200)})],{type:"text/plain"}));}catch(_){}}
+["input","change","pointerdown"].forEach(function(ev){document.addEventListener(ev,function(e){if(!uSent&&e&&e.isTrusted&&(e.target.tagName==="TEXTAREA"||e.target.tagName==="INPUT"||e.target.tagName==="SELECT")){uSent=1;ping("use-interact");}},true);});
+var fb=document.getElementById("cs-r43-free");
+if(fb)fb.addEventListener("click",function(e){if(/Edge\/1[2-8]\./.test(navigator.userAgent||""))return;ping("cta");var f=document.querySelector('form[action*="/order"]');if(f){var b=f.querySelector('button[name="plan"][value="free"]');if(b)b.click();else f.submit();}});
+var sb=document.getElementById("cs-r43-share");
+if(sb)sb.addEventListener("click",function(){try{var orig=document.getElementById("shareRubric");if(orig){orig.click();}else{navigator.clipboard&&navigator.clipboard.writeText(location.href);}sb.textContent="✓ Link Copied!";ping("share");setTimeout(function(){sb.textContent="🔗 Share #r=";},2500);}catch(_){}});
+}catch(_){}})();</script>
 </body>
 </html>
