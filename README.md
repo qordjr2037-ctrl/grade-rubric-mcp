@@ -1,5 +1,7 @@
 # GradeMate Essay Rubric & Comment Bank MCP (`grade-rubric-mcp`)
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/@qordjr2037-ctrl/grade-rubric-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@qordjr2037-ctrl/grade-rubric-mcp)
+
 Zero-dependency offline Model Context Protocol (MCP) server for teachers and instructors who grade essays with rubrics (Canvas SpeedGrader, Google Classroom, AP/IB, college composition).
 
 - **Free Web Calculator & Shareable Rubric Builder:** https://qordjr2037-ctrl.github.io/grade-rubric-mcp/
