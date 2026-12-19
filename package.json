@@ -1,0 +1,16 @@
+{
+  "name": "grade-rubric-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Offline essay rubric scoring drafts, SpeedGrader comment bank generator & class grade calibration MCP server for teachers.",
+  "bin": {
+    "grade-rubric-mcp": "bin/grade-rubric-mcp.js"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qordjr2037-ctrl/grade-rubric-mcp.git"
+  },
+  "homepage": "https://qordjr2037-ctrl.github.io/grade-rubric-mcp/",
+  "keywords": ["mcp", "rubric", "grading", "teachers", "speedgrader", "education", "comment-bank"]
+}

@@ -1,0 +1,39 @@
+{
+  "manifest_version": "0.3",
+  "name": "grade-rubric-mcp",
+  "display_name": "GradeMate Essay Rubric & Comment Bank MCP",
+  "version": "0.1.0",
+  "description": "Draft criterion-level essay rubric scores with quoted evidence, build reusable SpeedGrader comment banks, and calibrate class grade distributions offline.",
+  "author": {
+    "name": "GradeMate by DeskWorks AI",
+    "url": "https://4eok.185.8.106.224.sslip.io/h/M114?utm_source=mcp-registry&utm_medium=manifest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qordjr2037-ctrl/grade-rubric-mcp"
+  },
+  "homepage": "https://qordjr2037-ctrl.github.io/grade-rubric-mcp/",
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "bin/grade-rubric-mcp.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/bin/grade-rubric-mcp.js"]
+    }
+  },
+  "tools": [
+    {
+      "name": "score_essay_rubric",
+      "description": "Draft criterion-level essay rubric scores with quoted sentence evidence, ambiguity flags, and a SpeedGrader-ready comment."
+    },
+    {
+      "name": "generate_comment_bank",
+      "description": "Generate a reusable teacher comment bank grouped by rubric criterion and mastery level."
+    },
+    {
+      "name": "calibrate_class_grades",
+      "description": "Audit a batch of rubric scores for class mean/median/SD, inflation warnings, and outlier essays."
+    }
+  ]
+}
